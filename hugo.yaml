@@ -225,6 +225,11 @@ menus:
       url: /portfolio/
       pre: briefcase
       weight: 5
+    - identifier: services
+      name: 服务
+      url: /services/
+      pre: handshake-o
+      weight: 6
     - identifier: about
       name: 关于
       pageRef: /about
