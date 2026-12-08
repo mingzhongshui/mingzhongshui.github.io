@@ -165,14 +165,11 @@ AOF日志：记录所有写操作，支持每秒/每次操作同步
 机械制造专业全日制大专毕业，后转行到互联网，至今已在 IT 行业工作 8 年（目前待业中，寻找合适机会）。
 技术栈 主攻语言：PHP 其他语言：Python、Java、JavaScript（早年写过） 前端能力：HTML + CSS 非主要方向，能满足基本协作需求 常用工具/框架：Laravel/Lumen、Yii、CI、PhalApi、Scrapy-Redis、Flask、RabbitMQ、Redis、MySQL、MongoDB、Docker、Git 技术标签：PHP Python Java Redis RabbitMQ Scrapy MongoDB Lumen
 系列文章：
-Python 相关文章集合 前端相关文章集合 后端相关文章集合 工作经历 深圳某上市地产公司（2021.9 – 2024.6） 负责 100+ 租户的 SaaS 系统维护，参与系统微服务拆分、Java 模块重构、技术文档编写。
+Python 相关文章集合 前端相关文章集合 后端相关文章集合 工作经历 独立开发者（2024-10-至今） 因家庭原因暂离全职岗位，期间以远程、项目制方式持续承接后端与全栈开发，保持稳定交付。
+Laravel + Swoole 协程重构多租户采集系统：1000+ 账号状态检测由串行 IO 等待改为协程并发 调度，任务耗时由 30 分钟级降至 1 分钟以内。 单人交付实时聊天系统：独立完成 WebSocket 推送、多语言与复杂状态管理的前端及后台管理 端，前端 3 天完成，较预估省一半时间。 基于 Dcat Admin 交付多套企业后台管理系统，独立完成需求沟通、表结构设计、开发与部署。 在此之前已有远程交付经验：2018–2019 年与一位从未见面的搭档，靠微信、电话把一款交友 + 购物 App 的后端从零做到上线，产品持续运营到 2022 年。 持续技术输出：博客累计 60+ 篇原创，覆盖多租户架构、并发与采集、AI 辅助工程实践。 深圳某上市地产公司（2021.9 – 2024.6） 负责 100+ 租户的 SaaS 系统维护，参与系统微服务拆分、Java 模块重构、技术文档编写。
 技术栈：Yii2 + RabbitMQ + Redis + Java
 物业管理系统
-维护多租户物业系统，累计修复客户反馈 bug 百余个，降低月均 bug 数 30% 以上； 主导多租户开户项目迁移，重新设计开户流程，效率提升 90%，开户时长缩短至分钟级； 负责隐私数据改造项目，完成代码及历史数据改造，确保符合 GDPR 规范，并通过安全审计； 研究多种语言加解密算法，实现帆软报表与 Java 代码间数据加密传输，保障数据安全，支持报表准确生成； 参与物业报修模块 Java 重构，完成基础数据改造及部门对接，保证数据按时交付，支持新业务上线。 深圳某跨境电商公司（2019.12 – 2021.9） 负责公司内部 ERP 系统开发，搭建 CI/CD 环境，自学 Python 研究反爬虫策略，完成亚马逊爬虫项目。
-技术栈：PHP + ThinkPHP + Python + Redis
-亚马逊平台爬虫系统
-纯 Python 爬虫，负责反爬机制研究、架构设计及技术落地。主要包括前台爬虫（商品、评论）和后台爬虫（报表自动下载）。
-使用 Scrapy-Redis 作为爬虫框架，Flask 提供接口 …  </content></entry><entry><title>简单几步安装PHP扩展</title><url>/posts/jiandanjibuanzhuangphpkuozhan/</url><categories><category>后端</category></categories><tags><tag>php</tag><tag>扩展</tag></tags><content type="html"><![CDATA[  有时候在安装PHP的时候，会漏掉一些平时不太常用的扩展，到以后再要去安装的时候，时常会因为版本不对出现各种问题，本文主要介绍一下通过简单几步安装扩展的方式。
+维护多租户物业系统，累计修复客户反馈 bug 百余个，降低月均 bug 数 30% 以上； 主导多租户开户项目迁移，重新设计开户流程，效率提升 …  </content></entry><entry><title>简单几步安装PHP扩展</title><url>/posts/jiandanjibuanzhuangphpkuozhan/</url><categories><category>后端</category></categories><tags><tag>php</tag><tag>扩展</tag></tags><content type="html"><![CDATA[  有时候在安装PHP的时候，会漏掉一些平时不太常用的扩展，到以后再要去安装的时候，时常会因为版本不对出现各种问题，本文主要介绍一下通过简单几步安装扩展的方式。
 步骤 先确定当前PHP版本php -v。如果服务器上没有PHP源码包，执行wget -c https://www.php.net/distributions/php-7.1.3.tar.gz下载对应的源码包（7.1.3为版本号，可任意替换你需要的版本），运行tar -xzvf php-7.1.3.tar.gz解压。如果有源码包，跳过；
 进入到ext下扩展目录cd php/ext/module；
 运行phpize，在当前目录下生成configure；
