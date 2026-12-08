@@ -228,7 +228,7 @@ menus:
     - identifier: services
       name: 服务
       url: /services/
-      pre: handshake-o
+      pre: balance-scale-left
       weight: 6
     - identifier: about
       name: 关于
