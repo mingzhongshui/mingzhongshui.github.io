@@ -1,10 +1,12 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>检索 on 命中水、</title><link>https://www.cxiansheng.cn/tags/%E6%A3%80%E7%B4%A2/</link><description>Recent content in 检索 on 命中水、</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Fri, 25 Dec 2026 20:11:16 +0800</lastBuildDate><atom:link href="https://www.cxiansheng.cn/tags/%E6%A3%80%E7%B4%A2/rss.xml" rel="self" type="application/rss+xml"/><item><title>企业知识库问答系统怎么搭？一份能照着做的架构清单</title><link>https://www.cxiansheng.cn/posts/2026-12-25-qiyezhishikuwendazenmeda/</link><pubDate>Fri, 25 Dec 2026 20:11:16 +0800</pubDate><guid>https://www.cxiansheng.cn/posts/2026-12-25-qiyezhishikuwendazenmeda/</guid><description>&lt;h1 id="企业知识库问答系统怎么搭一份能照着做的架构清单"&gt;企业知识库问答系统怎么搭？一份能照着做的架构清单
-&lt;a class="header-anchor" href="#%e4%bc%81%e4%b8%9a%e7%9f%a5%e8%af%86%e5%ba%93%e9%97%ae%e7%ad%94%e7%b3%bb%e7%bb%9f%e6%80%8e%e4%b9%88%e6%90%ad%e4%b8%80%e4%bb%bd%e8%83%bd%e7%85%a7%e7%9d%80%e5%81%9a%e7%9a%84%e6%9e%b6%e6%9e%84%e6%b8%85%e5%8d%95"&gt;&lt;/a&gt;
-&lt;/h1&gt;
- &lt;blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>检索 on 命中水、</title><link>https://www.cxiansheng.cn/tags/%E6%A3%80%E7%B4%A2/</link><description>Recent content in 检索 on 命中水、</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Fri, 25 Dec 2026 20:11:16 +0800</lastBuildDate><atom:link href="https://www.cxiansheng.cn/tags/%E6%A3%80%E7%B4%A2/rss.xml" rel="self" type="application/rss+xml"/><item><title>企业知识库问答系统怎么搭？一份能照着做的架构清单</title><link>https://www.cxiansheng.cn/posts/2026-12-25-qiyezhishikuwendazenmeda/</link><pubDate>Fri, 25 Dec 2026 20:11:16 +0800</pubDate><guid>https://www.cxiansheng.cn/posts/2026-12-25-qiyezhishikuwendazenmeda/</guid><description>&lt;blockquote&gt;
  &lt;p&gt;最近接了个项目：给一家企业做内部的知识问答系统。&lt;/p&gt;
 &lt;p&gt;本来不太敢接，后来发现最难的压根不是模型。&lt;/p&gt;
 
  &lt;/blockquote&gt;
 &lt;p&gt;最近接了个项目：给一家企业做内部的知识问答系统。&lt;/p&gt;
-&lt;p&gt;说白了就是：公司里的文档散在各处，员工想问点什么，不用翻文件夹、不用挨个问人，打一句话，系统照着公司自己的资料回答他。&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;说白了就是：公司里的文档散在各处，员工想问点什么，不用翻文件夹、不用挨个问人，打一句话，系统照着公司自己的资料回答他。&lt;/p&gt;
+&lt;p&gt;我本来不太敢接。原因很实在——主业写了多年 PHP，RAG、向量、召回、重排这些词，之前只在别人的文章里见过，真要自己从头搭一套能上线的，心里没底。&lt;/p&gt;
+&lt;p&gt;但真拆开看，它没那么复杂。剥掉那些新名词，干的还是后端最熟的那套活：&lt;strong&gt;数据进来、清洗、建索引、查询、返回&lt;/strong&gt;。只是中间多了几个模型，还多了一条以前不太会碰的约束——&lt;strong&gt;谁能看什么，一点都不能错&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;客户那边的业务和具体资料不方便透露，这篇只聊技术：这套系统我是怎么拆的，哪些地方纠结过，哪些坑是提前绕开的。&lt;/p&gt;
+&lt;p&gt;如果你正好也在思考怎么处理类似的业务，可以当一份清单对着看。&lt;/p&gt;
+&lt;hr&gt;</description></item></channel></rss>

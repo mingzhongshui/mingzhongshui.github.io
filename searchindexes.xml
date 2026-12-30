@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><search><entry><title>企业知识库问答系统怎么搭？一份能照着做的架构清单</title><url>/posts/2026-12-25-qiyezhishikuwendazenmeda/</url><categories><category>后端</category></categories><tags><tag>RAG</tag><tag>问答系统</tag><tag>企业知识库</tag><tag>AI落地</tag><tag>检索</tag></tags><content type="html">  企业知识库问答系统怎么搭？一份能照着做的架构清单 最近接了个项目：给一家企业做内部的知识问答系统。
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><search><entry><title>企业知识库问答系统怎么搭？一份能照着做的架构清单</title><url>/posts/2026-12-25-qiyezhishikuwendazenmeda/</url><categories><category>后端</category></categories><tags><tag>RAG</tag><tag>问答系统</tag><tag>企业知识库</tag><tag>AI落地</tag><tag>检索</tag></tags><content type="html">   最近接了个项目：给一家企业做内部的知识问答系统。
 本来不太敢接，后来发现最难的压根不是模型。
 最近接了个项目：给一家企业做内部的知识问答系统。
 说白了就是：公司里的文档散在各处，员工想问点什么，不用翻文件夹、不用挨个问人，打一句话，系统照着公司自己的资料回答他。
@@ -15,7 +15,8 @@
 最后那个「谁能看」，行业里叫 ACL（访问控制列表），说白了就是一张名单，写着这个文件归哪些人、哪些部门可见。
 为什么一进门就要记？
 因为后面所有环节都靠它：切块要带上它，建索引要带上它，查询的时候还得靠它筛人。
-这东西进场时没记全，后面补基本没戏——你总不能等员工问出「我为什么能看到这份文件」的时候，再回头翻原始 …  </content></entry><entry><title>我用 WorkBuddy + Hy 4.1帮老婆搞了个课程自助学习的小工具</title><url>/posts/woyongai-bangwolaopo-gaolege-kechengzizhuxuexi-xiaogongju/</url><categories><category>后端</category></categories><tags><tag>AI</tag><tag>WorkBuddy</tag><tag>Python</tag><tag>Playwright</tag><tag>pywebview</tag></tags><content type="html">  我用 WorkBuddy + Hy 4.1帮老婆搞了个课程自助学习的小工具 老婆是老师，每年都有继续教育要刷够学时。
+这东西进场时没记全，后面补基本没戏——你总不能等员工问出「我为什么能看到这份文件」的时候，再回头翻原始文档猜权限吧。
+2. 知道哪里变了，四类变化分开 …  </content></entry><entry><title>我用 WorkBuddy + Hy 4.1帮老婆搞了个课程自助学习的小工具</title><url>/posts/woyongai-bangwolaopo-gaolege-kechengzizhuxuexi-xiaogongju/</url><categories><category>后端</category></categories><tags><tag>AI</tag><tag>WorkBuddy</tag><tag>Python</tag><tag>Playwright</tag><tag>pywebview</tag></tags><content type="html">   老婆是老师，每年都有继续教育要刷够学时。
 课有几十门，每门几个到十几个片段，播着播着还会弹一个「随堂打卡」，5 分钟内不点确定，进度就卡住。说到底，这些机制就一个目的——要求人坐在电脑前面。
 我做了十多年后端，Python 只算会用，桌面软件没做过。这次想试试：这些烦人的活，能不能让 AI 帮我做成一个自动学习的小工具。
 一、前言 先说结果：做出来了，也真的在用了。
@@ -25,7 +26,7 @@
 二、背景：这事为什么烦人 把课程学一遍，要应付这些事：
 随堂打卡：播放中不定时弹窗，要在 5 分钟内点「确定打卡」，不然进度卡住； 弹窗打断：同时开多门课会弹「该课程已暂停学习」，得点刷新恢复； 不知道哪门学完了：要一门门点进去看百分比； 进度最后一段不涨：播到 94%~96% 左右，平台进度就不再涨，必须真正播完才算； 不能直达课程页：直接打开课程列表会被踢到登录页，必须从智慧教育 SSO 走一圈：SSO → 首页 → 点某个 banner → 带令牌跳转 → 我的课堂。 视频加载失败：课程列表显示没学，点进去死活播放不了，后面才发现是平台接口返回的视频签名过期了 技术选型没什么纠结：Python + Playwright，浏览器直接用系统自带的 Edge（省得下载内核）；要做界面了，就用 pywebview 套一层窗口，再用 PyInstaller 打成 exe。这几样都是 AI 熟悉、出了问题比较容易搜到答案的东西。
 三、为什么是 WorkBuddy + Hy 4.1，不是 Codex 或 Claude 先把话放这：Codex、Claude 都很强，不选它们不是因为它们不行，而是这次的项目我觉得很简单，犯不着用“牛刀”。
-这个项目里，「写代码」大概只占一半，另一半是：装依赖、跑测试、启动 exe 看窗口有没有起来、 …  </content></entry><entry><title>不需要服务器，免费搭建自己的博客网站</title><url>/posts/2026-06-11-mianfeidajianzijidebokewangzhan/</url><categories><category>后端</category></categories><tags><tag>gitHub pages</tag><tag>博客搭建</tag></tags><content type="html">  从 Typecho 迁移到 GitHub Pages 的完整记录 前言 我的云服务器到期了。上面跑着一个 Typecho 博客，文章不多，撑死几十篇。续费一年几百块，就为了托管一堆静态 HTML 页面 —— 怎么算都亏。
+这个项目里，「写代码」大概只占一半，另一半是：装依赖、跑测试、启动 exe 看窗口有没有起来、截界面图、翻打包日志、改完 HTML 看效果、用真实页面抓 195 个请求 …  </content></entry><entry><title>不需要服务器，免费搭建自己的博客网站</title><url>/posts/2026-06-11-mianfeidajianzijidebokewangzhan/</url><categories><category>后端</category></categories><tags><tag>gitHub pages</tag><tag>博客搭建</tag></tags><content type="html">  从 Typecho 迁移到 GitHub Pages 的完整记录 前言 我的云服务器到期了。上面跑着一个 Typecho 博客，文章不多，撑死几十篇。续费一年几百块，就为了托管一堆静态 HTML 页面 —— 怎么算都亏。
 于是决定搬家。新方案的要求很简单：不花钱、不用维护服务器、写文章不费劲。
 最终选了 GitHub Pages + Hugo。这篇文章记录整个迁移过程，踩过的坑和处理思路都写清楚。如果你也打算把自己博客从动态系统迁出来，直接照着来就行。
 为什么是 Hugo + GitHub Pages？ 备选方案不少。Hexo 生态成熟但构建慢，VuePress 偏文档站点，Jekyll 是 GitHub Pages 亲儿子但本地环境折腾人。
